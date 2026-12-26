@@ -3,12 +3,17 @@ export default Dashboard
 
 
 import "../App.css"
-import thread from "../../public/logo/thread.svg"
+import thread from "../../public/logo/threadRed.svg"
 
 function Dashboard(){
 
     return(
             <div className="dashboard">
+                    <img
+                        src={thread}
+                        className="background-thread"
+                        alt=""
+                    />
                 <div className="navbar">
 
                     <img src="../../public/logo/thread.png" alt="" className="navbar-thread"/>
@@ -55,11 +60,10 @@ function Dashboard(){
                                         type="text"
                                         defaultValue="Welcome"
                                         className=""
-                                        />
-                                    </div>
+                                    />
                                 </div>
+                            </div>
                         </div>
-                    
                     </div>
                 </div>
             </div>

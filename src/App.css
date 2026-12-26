@@ -353,8 +353,14 @@ body {
     height: 100vh;
     overflow-x: hidden;
     overflow-y: auto;
+    background-color: #1769aa;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='104' viewBox='0 0 90 104'%3E%3Cg stroke='white' stroke-opacity='0.55' stroke-width='1'%3E%3Cpath d='M45 0 V10 M40 5 H50 M0 52 V62 M-5 57 H5 M90 52 V62 M85 57 H95 M45 104 V114 M40 109 H50'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-size: 90px 104px;
 
 }
+
 .navbar{
     width: 100%;
     height: auto;
@@ -441,14 +447,14 @@ body {
         45deg,
         transparent 0px,
         transparent 8px,
-        white 8px,
+        white 9px,
         white 8.5px
     );
     /* background-color: aqua; */
     /* margin: 30px; */
-    border-radius: 20px;
-    width: 220px;
-    height: 220px;
+    border-radius: 16px;
+    width: 219px;
+    height: 219px;
     box-shadow: inset 0 0 0 1px white;
 }
 .boardsGrid {
@@ -466,8 +472,8 @@ body {
     height: 220px;
     border-radius: 16px;
     overflow: hidden;
-    border: 2px solid rgba(0, 0, 0, 0.5);
-    background: #1769aa;
+    border: 1px solid rgba(0, 0, 0, 1);
+    background: transparent;
     box-shadow: 0 4px 8px rgba(0,0,0,0.2);
     cursor: pointer;
     display: flex;
@@ -477,7 +483,7 @@ body {
 }
 
 .boardCard:hover{
-    transform: translate(-8px, -8px);
+    transform: translate(-10px, -10px);
 }
 
 .boardPreview {
@@ -487,6 +493,8 @@ body {
 .boardCardFooter {
     height: 45px;
     background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -502,4 +510,31 @@ body {
     text-align: center;
     font-size: 16px;
     font-family: inherit;
+}
+.background-thread {
+    position: absolute;
+    top: 0;
+    left: -20px;
+    width: 105%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+.dashboard::-webkit-scrollbar {
+    width: 10px;
+    
+}
+
+.dashboard::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.dashboard::-webkit-scrollbar-thumb {
+    background: rgba(0, 35, 65, 0.7);
+    border: 2px solid #1769aa;
+    border-radius: 10px;
+}
+
+.dashboard::-webkit-scrollbar-thumb:hover {
+    background: #e5393f;
 }
